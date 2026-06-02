@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graça Queiroz Estética</title>
+  <meta name="description" content="Clínica Graça Queiroz Estética - tratamentos faciais, corporais, beleza e bem-estar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-bar">
+        <h1>Graça Queiroz <span>Estética</span></h1>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=1400&q=80" alt="Interior da clínica Graça Queiroz Estética" />
+        <button class="btn-primary hero-btn" data-open-booking>Agendar</button>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <h2 class="section-title">Sobre Nós</h2>
+      <div class="carousel" data-carousel="about">
+        <img class="carousel-img active" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1400&q=80" alt="Ambiente da clínica" />
+        <img class="carousel-img" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1400&q=80" alt="Sala de tratamento" />
+        <img class="carousel-img" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1400&q=80" alt="Tratamento corporal" />
+        <button class="carousel-btn prev" data-carousel-prev="about" aria-label="Anterior">‹</button>
+        <button class="carousel-btn next" data-carousel-next="about" aria-label="Próximo">›</button>
+      </div>
+      <div class="about-text">
+        <p>A Graça Queiroz Estética nasceu da crença de que a beleza é, antes de tudo, um reflexo do bem-estar. Cada procedimento é pensado de forma individualizada, respeitando a história, os desejos e a fisiologia única de cada paciente.</p>
+        <p>Com tecnologia de ponta e uma equipe especializada, oferecemos tratamentos que vão além da superfície — promovendo resultados naturais, duradouros e alinhados com o que há de mais avançado na estética contemporânea.</p>
+        <p>Nossa abordagem integrada combina dermatologia, procedimentos estéticos avançados e acompanhamento contínuo, garantindo segurança e excelência em cada etapa.</p>
+      </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section id="especialidades" class="section bordered">
+      <h2 class="section-title">Especialidades</h2>
+      <div class="treatments" id="treatments"></div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="section bordered">
+      <h2 class="section-title">Feedbacks</h2>
+      <div class="testimonial-box">
+        <button class="testimonial-btn prev" id="testPrev" aria-label="Anterior">‹</button>
+        <button class="testimonial-btn next" id="testNext" aria-label="Próximo">›</button>
+        <div class="testimonial-content">
+          <p class="quote" id="testQuote"></p>
+          <p class="author" id="testAuthor"></p>
+          <p class="treatment" id="testTreatment"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section bordered">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact">
+        <div><p class="label">Endereço:</p><p class="muted">Conjunto IHI - R. Três, casa 12 - Núcleo Hab. Novo Gama, Novo Gama - GO, 72860-153</p></div>
+        <div><p class="label">Telefone:</p><a href="tel:+5561993981805" class="link">(61) 99398-1805</a></div>
+        <div><p class="label">Horário de funcionamento:</p><p class="muted">Segunda a Sábado, 9h às 18h</p></div>
+        <div><p class="label">Instagram:</p><a href="https://www.instagram.com/gracaqueirozestetica/" target="_blank" rel="noopener" class="muted-link">@gracaqueirozestetica</a></div>
+        <button class="btn-primary" data-open-booking>Agendar consulta</button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p class="brand">Graça Queiroz Estética</p>
+      <p class="copy">© <span id="year"></span> Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+  <!-- MODAL AGENDAMENTO -->
+  <div class="modal" id="bookingModal" hidden>
+    <div class="modal-backdrop" data-close-booking></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-booking aria-label="Fechar">×</button>
+      <h3>Agendar consulta</h3>
+      <form id="bookingForm">
+        <label>Nome
+          <input type="text" name="nome" required />
+        </label>
+        <label>Telefone
+          <input type="tel" name="telefone" required />
+        </label>
+        <label>Tratamento
+          <select name="tratamento" id="bookingTreatment" required></select>
+        </label>
+        <label>Data preferida
+          <input type="date" name="data" required />
+        </label>
+        <button type="submit" class="btn-primary">Confirmar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
